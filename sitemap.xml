@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://michaelmeshbrad.github.io/LowMoorScouts/</loc>
-    <lastmod>2025-11-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://20thbfdsth.org.uk/</loc></url>
+  <url><loc>https://20thbfdsth.org.uk/join/</loc></url>
+  <url><loc>https://20thbfdsth.org.uk/volunteer/</loc></url>
+  <url><loc>https://20thbfdsth.org.uk/contact/</loc></url>
+  <url><loc>https://20thbfdsth.org.uk/join/squirrels/</loc></url>
+  <url><loc>https://20thbfdsth.org.uk/join/beavers/</loc></url>
+  <url><loc>https://20thbfdsth.org.uk/join/cubs/</loc></url>
+  <url><loc>https://20thbfdsth.org.uk/join/scouts/</loc></url>
+  <url><loc>https://20thbfdsth.org.uk/privacy/</loc></url>
 </urlset>

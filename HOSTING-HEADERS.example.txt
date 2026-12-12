@@ -1,0 +1,9 @@
+OPTIONAL HTTP HEADERS (configure on your host; not automatically active)
+
+X-Content-Type-Options: nosniff
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=()
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https://20thbfdsth.org.uk data:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'
+
+Test CSP on deployed site before enforcement, including JSON-LD visibility and host-injected scripts. Set HSTS only after confirming all required HTTPS endpoints. Use gzip/Brotli where supported. Cache CSS/JS with revalidation; do not cache unversioned files indefinitely.

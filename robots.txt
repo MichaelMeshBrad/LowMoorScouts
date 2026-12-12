@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://michaelmeshbrad.github.io/LowMoorScouts/sitemap.xml
+Sitemap: https://20thbfdsth.org.uk/sitemap.xml
