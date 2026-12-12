@@ -1,4 +1,4 @@
-LOW MOOR SCOUTS V4.2 — PHOTOGRAPHY UPDATE
+LOW MOOR SCOUTS V4.3 — NAVIGATION AND ANALYTICS UPDATE
 
 Back up your live V4.1 site. Extract this ZIP and merge the contents into the existing website root, replacing matching files. DO NOT delete your existing images/ directory, HQ photograph, section logos or any hosting configuration.
 
@@ -26,3 +26,7 @@ scouts-01.webp — a-scout-taking-part-in-archerymin.webp
 scouts-02.webp — two-girls-doing-a-crate-stacking-activity-holding-onto-each-other-and-laughingmin.webp
 volunteer-01.webp — two-women-and-a-male-volunteer-chatting-one-of-the-women-is-making-a-heart-shape-with-her-hands.webp
 volunteer-02.webp — cubs-volunteer-talking.jpg
+
+V4.3: explicit Home navigation on every page, a slightly larger homepage logo, and the full Group name in the homepage hero. Mobile navigation switches to the menu at 850px to keep the header comfortable. All existing images and content retained.
+
+Statcounter project 13182793 is configured centrally in assets/site.js for every HTML page. Optional analytics starts only when allowed, with Statcounter client storage disabled. The unconditional noscript pixel is intentionally omitted so it cannot bypass consent. Footer Analytics preferences lets visitors change their selection; the preference is stored for 180 days. Review the updated privacy notice and confirm the Statcounter project settings (disable session replay if enabled, review retention and processing arrangements). Confirm a real visit appears in Statcounter after accepting analytics on the deployed site. Clear any CDN/browser caches.
