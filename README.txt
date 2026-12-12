@@ -1,12 +1,28 @@
-LOW MOOR SCOUTS – V4.1 | DEPLOYMENT
+LOW MOOR SCOUTS V4.2 — PHOTOGRAPHY UPDATE
 
-A lean static recruitment site: homepage, join overview, four section pages, volunteer, contact, privacy, and a custom 404. Only four main navigation entries. No database, tracking code, CMS, forms backend or Facebook embed.
+Back up your live V4.1 site. Extract this ZIP and merge the contents into the existing website root, replacing matching files. DO NOT delete your existing images/ directory, HQ photograph, section logos or any hosting configuration.
 
-1. Back up the current site. Upload the contents of this ZIP into the document root. Preserve /images/ (scouts-logo.png, hq.png, squirrels-logo.png, beavers-logo.png, cubs-logo.png, scouts-section-logo.png). Existing assets remain referenced at their original HTTPS URLs. The build environment could not download the images. If changing hosts, transfer the images first. Keep the domain unchanged unless updating all canonical and image URLs.
-2. Ensure directory index files work at /join/, /join/squirrels/, /join/beavers/, /join/cubs/, /join/scouts/, /volunteer/, /contact/, /privacy/. Configure /404.html as the error document with HTTP 404 status. Redirect /index.html variants to their canonical directory URLs, and preserve any other legacy URLs based on your hosting logs. Enforce HTTPS and one hostname. The optional HOSTING-HEADERS.example.txt is advice, not an active config; keep deployment notes out of the public document root.
-3. Test the existing OSM joining route in a normal browser; automated verification was blocked. Confirm join@20thbfdsth.org.uk is monitored and correct (carried forward from V3; live site obscures its email). Adult enquiries go to this email; no new data collection. Confirm Facebook, YouTube and directions links on a physical phone.
-4. Review privacy wording with Group/hosting arrangements. Google Fonts supplies Nunito Sans; no local font files included. No identifiable local members are added. Approved HQ photograph and drone tour are retained. No invented founding date or formal four-week commitment.
-5. Submit https://20thbfdsth.org.uk/sitemap.xml to Google Search Console and run live Lighthouse and accessibility checks. SEO-ready does not guarantee ranking. Do not claim WCAG conformance without a full review.
-6. Optional host-level uptime and link monitoring; no service is configured by this package. Review external links, email, policies and photo permissions occasionally. Meeting times are published on the homepage, join overview and four section pages; review whenever a section changes its schedule. Cubs and Scouts show the January 2027 arrangements with a transition note. The notice automatically disappears on 1 February 2027 for visitors with JavaScript enabled; the regular timetable remains. For a permanent removal (including visitors without JavaScript), delete the paragraphs carrying the data-january-times attribute after February begins. Fees and availability are supplied on enquiry. Facebook carries news and events.
+All existing recruitment text, links and meeting times have been retained. External HTTP(S) links open in a new browser tab with noopener and noreferrer; internal navigation stays in the same tab. Email links retain their normal behaviour.
 
-Preview: standalone homepage with CSS/JS embedded; the complete ZIP is the deployment version. Full navigation requires serving the ZIP at the root of an HTTP server.
+Photos are locally hosted under images/recruitment/. To change one, replace its named WebP and corresponding -800.webp variant where supplied. Keep the aspect ratio similar and update its alt text in the applicable HTML if the subject changes. Clear any hosting/CDN cache after deployment.
+
+The original HQ photograph and logos are still referenced from your live site's images/ directory. The supplied duplicate Beaver photograph and Explorer photograph are not included in the recruitment layout. Stock images are illustrative, not represented as members of the 20th.
+
+Check the website and external links after uploading, especially the OSM form, Facebook, drone video, and email addresses. No new CMS, accounts, or dependencies.
+
+PHOTO INVENTORY
+squirrels-01.webp — Squirrels 2026 - 1 - jpg.webp
+squirrels-02.webp — Squirrels 2026 - 8 - jpg.webp
+squirrels-03.webp — Squirrels 2026 - 2 - jpg.webp
+squirrels-04.webp — Squirrels 2026 - 4 - jpg.webp
+beavers-01.webp — Beaver Scouts 2026 - 1 - jpg.webp
+beavers-02.webp — Beaver Scouts 2026 - 2 - jpg.webp
+beavers-03.webp — Beaver Scouts 2026 - 5 - jpg.webp
+cubs-01.webp — Cub high ropes 2 jpg.webp
+cubs-02.webp — Three Cubs model making.webp
+cubs-03.webp — Two Cubs in helmets celebrating jpg.webp
+cubs-04.webp — Three female Cubs jpg.webp
+scouts-01.webp — a-scout-taking-part-in-archerymin.webp
+scouts-02.webp — two-girls-doing-a-crate-stacking-activity-holding-onto-each-other-and-laughingmin.webp
+volunteer-01.webp — two-women-and-a-male-volunteer-chatting-one-of-the-women-is-making-a-heart-shape-with-her-hands.webp
+volunteer-02.webp — cubs-volunteer-talking.jpg
