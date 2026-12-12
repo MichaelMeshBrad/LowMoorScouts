@@ -30,3 +30,5 @@ volunteer-02.webp — cubs-volunteer-talking.jpg
 V4.3: explicit Home navigation on every page, a slightly larger homepage logo, and the full Group name in the homepage hero. Mobile navigation switches to the menu at 850px to keep the header comfortable. All existing images and content retained.
 
 Statcounter project 13182793 is configured centrally in assets/site.js for every HTML page. Optional analytics starts only when allowed, with Statcounter client storage disabled. The unconditional noscript pixel is intentionally omitted so it cannot bypass consent. Footer Analytics preferences lets visitors change their selection; the preference is stored for 180 days. Review the updated privacy notice and confirm the Statcounter project settings (disable session replay if enabled, review retention and processing arrangements). Confirm a real visit appears in Statcounter after accepting analytics on the deployed site. Clear any CDN/browser caches.
+
+V4.4: compact analytics panel in the bottom-right corner, above mobile recruitment buttons. No layout shift or changes to consent behaviour.

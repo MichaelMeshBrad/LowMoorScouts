@@ -27,3 +27,10 @@ main,footer{overflow-wrap:anywhere}.contact-grid>*,.faq-grid>*,.about-grid>*,.he
 
 /* Optional analytics: unobtrusive, in-flow, equally prominent choices. */
 .analytics-choice[hidden],.analytics-settings[hidden]{display:none!important}.analytics-choice{background:#f6f2fb;color:var(--ink);border-bottom:1px solid #e3dce9;padding:14px 0}.analytics-inner{display:flex;align-items:center;justify-content:space-between;gap:16px}.analytics-inner p{font-size:.88rem;margin:2px 0 0}.analytics-actions{display:flex;flex-wrap:wrap;gap:8px;flex-shrink:0}.analytics-actions button{min-height:44px;padding:8px 14px;background:#fff;color:var(--deep);border:1px solid var(--purple);border-radius:8px;font-size:.9rem;font-weight:800;cursor:pointer}.analytics-settings{background:none;color:inherit;text-decoration:underline;border:0;padding:8px 0;font-size:inherit;cursor:pointer}.home-group-name{margin-top:0!important}@media(max-width:720px){.analytics-inner{align-items:flex-start;flex-direction:column;gap:9px}.analytics-actions{flex-shrink:1}.analytics-actions button{min-height:44px}}
+
+/* V4.4: compact floating analytics notice; does not move page content. */
+.analytics-choice{position:fixed;right:20px;bottom:20px;left:auto;width:min(360px,calc(100% - 40px));z-index:20;background:#fff;border:1px solid #e3dce9;border-radius:14px;padding:16px;box-shadow:0 6px 28px #201a2626;max-height:calc(100dvh - 40px);overflow:auto}
+.analytics-choice .analytics-inner{width:100%;margin:0;display:flex;flex-direction:column;align-items:stretch;gap:12px}
+.analytics-choice strong{font-size:1rem;line-height:1.3}.analytics-choice .analytics-inner p{font-size:.86rem;line-height:1.45;margin-top:4px}
+.analytics-choice .analytics-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;flex-shrink:1}.analytics-choice .analytics-actions button{padding:8px 10px;min-width:0;line-height:1.2}
+@media(max-width:720px){.analytics-choice{right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));width:min(360px,calc(100% - 24px));padding:12px;max-height:calc(100dvh - 100px)}.has-recruit .analytics-choice{bottom:calc(88px + env(safe-area-inset-bottom,0px));max-height:calc(100dvh - 108px)}}
