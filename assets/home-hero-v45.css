@@ -1,0 +1,17 @@
+/* V4.5: homepage only – a lighter backdrop for the headquarters photograph. */
+.photo-home .hero { background: var(--soft); }
+.photo-home .hero::before {
+  content: ""; position: absolute; inset: 0; background: var(--purple);
+  clip-path: polygon(0 0, 59% 0, 52% 100%, 0 100%);
+  pointer-events: none;
+}
+.photo-home .hero-media { box-shadow: 0 16px 38px #29065026; }
+@media (max-width: 720px) {
+  .photo-home .hero::before { display: none; }
+  .photo-home .hero-copy { position: relative; isolation: isolate; }
+  .photo-home .hero-copy::before {
+    content: ""; position: absolute; z-index: -1;
+    inset: -100px -100vw -13px; background: var(--purple);
+    pointer-events: none;
+  }
+}
